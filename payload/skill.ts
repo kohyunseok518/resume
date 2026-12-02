@@ -2,12 +2,17 @@ import { ISkill } from '../component/skill/ISkill';
 
 const language: ISkill.Skill = {
   category: 'Language',
-  items: [{ title: 'Java' }, { title: 'JavaScript' }, { title: 'Python' }],
+  items: [{ title: 'Java' }, { title: 'Python' }],
 };
 
 const framework: ISkill.Skill = {
   category: 'Framework',
-  items: [{ title: 'Spring Boot' }, { title: 'Spring Data JPA' }, { title: 'Vue' }],
+  items: [
+    { title: 'Spring Legacy' },
+    { title: 'Spring Boot' },
+    { title: 'Spring Data JPA' },
+    { title: 'MyBatis' },
+  ],
 };
 
 const database: ISkill.Skill = {
