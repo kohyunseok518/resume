@@ -28,7 +28,7 @@ const project: IProject.Payload = {
         },
         {
           content:
-            '운영 뒤 리팩토링: 콕 목록 조회 API의 DB 조회를 5개에서 3개로 줄이고, 부하 테스트로 DB 조회 수 39% 감소 확인',
+            '운영 종료 후 리팩토링: 콕 목록 조회 API의 DB 조회를 5개에서 3개로 줄이고, 부하 테스트로 DB 조회 수 39% 감소 확인',
         },
         {
           content:
