@@ -34,7 +34,7 @@ const profile: IProfile.Payload = {
     },
     {
       title: '포트폴리오',
-      link: 'https://kohyunseok518.github.io/portfolio/v3/',
+      link: 'https://kohyunseok518.github.io/portfolio/',
       icon: faBriefcase,
     },
   ],
