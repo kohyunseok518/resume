@@ -1,4 +1,4 @@
-import { faEnvelope, faPhone, faBriefcase, faBlog } from '@fortawesome/free-solid-svg-icons';
+import { faEnvelope, faPhone, faBriefcase } from '@fortawesome/free-solid-svg-icons';
 import { faGithub } from '@fortawesome/free-brands-svg-icons';
 
 import { IProfile } from '../component/profile/IProfile';
@@ -26,11 +26,6 @@ const profile: IProfile.Payload = {
     {
       link: 'https://github.com/kohyunseok518',
       icon: faGithub,
-    },
-    {
-      title: 'view45690.tistory.com',
-      link: 'https://view45690.tistory.com',
-      icon: faBlog,
     },
     {
       title: '포트폴리오',
