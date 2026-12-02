@@ -32,7 +32,7 @@ const project: IProject.Payload = {
         },
         {
           content:
-            '기술스택: Java, Spring Boot, JPA, MySQL, Redis, WebSocket(STOMP), AWS, GitHub Actions',
+            '기술스택: Java, Spring Boot, JPA, MySQL, Redis, WebSocket(STOMP), Flyway, AWS, GitHub Actions, Next.js',
         },
       ],
     },
@@ -61,7 +61,7 @@ const project: IProject.Payload = {
             '색인 정합성: MySQL 청크 수와 FAISS 벡터 수를 비교하는 검사로 색인 누락 재발 방지',
         },
         {
-          content: '기술스택: Python, FastAPI, OpenAI API, BM25(Kiwi), FAISS, MySQL, S3, Docker',
+          content: '기술스택: Python, FastAPI, BM25(Kiwi), FAISS, MySQL, S3, Docker',
         },
       ],
     },

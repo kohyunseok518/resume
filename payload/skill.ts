@@ -2,7 +2,7 @@ import { ISkill } from '../component/skill/ISkill';
 
 const language: ISkill.Skill = {
   category: 'Language',
-  items: [{ title: 'Java' }, { title: 'Python' }],
+  items: [{ title: 'Java' }, { title: 'JavaScript' }, { title: 'Python' }],
 };
 
 const framework: ISkill.Skill = {
@@ -17,7 +17,7 @@ const framework: ISkill.Skill = {
 
 const database: ISkill.Skill = {
   category: 'Database',
-  items: [{ title: 'MySQL' }, { title: 'Redis' }],
+  items: [{ title: 'MySQL' }, { title: 'Redis' }, { title: 'Flyway' }],
 };
 
 const ai: ISkill.Skill = {
