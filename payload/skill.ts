@@ -2,12 +2,12 @@ import { ISkill } from '../component/skill/ISkill';
 
 const language: ISkill.Skill = {
   category: 'Language',
-  items: [{ title: 'Java' }, { title: 'Python' }],
+  items: [{ title: 'Java' }, { title: 'JavaScript' }, { title: 'Python' }],
 };
 
 const framework: ISkill.Skill = {
   category: 'Framework',
-  items: [{ title: 'Spring Boot' }, { title: 'Spring Data JPA' }, { title: 'FastAPI' }],
+  items: [{ title: 'Spring Boot' }, { title: 'Spring Data JPA' }, { title: 'Vue' }],
 };
 
 const database: ISkill.Skill = {
@@ -17,16 +17,12 @@ const database: ISkill.Skill = {
 
 const ai: ISkill.Skill = {
   category: 'AI',
-  items: [{ title: 'LangChain' }, { title: 'RAG(BM25, FAISS, pgvector)' }],
+  items: [{ title: 'RAG' }],
 };
 
 const infra: ISkill.Skill = {
   category: 'Infra',
-  items: [
-    { title: 'AWS(EC2, ALB, Auto Scaling, RDS, ElastiCache, S3, CloudWatch)' },
-    { title: 'GitHub Actions' },
-    { title: 'Docker' },
-  ],
+  items: [{ title: 'AWS' }, { title: 'Docker' }, { title: 'GitHub Actions(CI/CD)' }],
 };
 
 const skill: ISkill.Payload = {
